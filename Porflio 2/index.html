@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Porfolio</title>
+    <style>
+      body {
+        background-image: url(6213932.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+      }
+      a {
+        text-decoration: none;
+        color: rgb(47, 94, 147);
+      }
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 90%;
+        background-color: black;
+        padding: 25px 9%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 100;
+      }
+      .navbar .logo {
+        font-size: 35px;
+        font-weight: bold;
+      }
+      .navbar ul {
+        list-style: none;
+        display: flex;
+        gap: 50px;
+        font-size: 20px;
+      }
+
+      .navbar ul li {
+        display: inline-block;
+      }
+      .navbar ul li:hover a,
+      .navbar ul li.active a {
+        color: rgb(7, 224, 7);
+      }
+      .span {
+        position: relative;
+        top: 50%;
+      }
+      h3 {
+        color: rgb(62, 163, 206);
+      }
+      .wrapper {
+        position: relative;
+        height: 100vh;
+        background-color: transparent;
+      }
+      .child1 {
+        position: absolute;
+        top: 20%;
+        bottom: 30%;
+        left: 50%;
+        font-size: 35px;
+        background-color: rgb(59, 78, 98);
+        width: 300px;
+        height: 300px;
+        border-radius: 50% 5px;
+        text-align: center;
+        animation: glow 2s infinite ease-in-out;
+        z-index: 10;
+      }
+
+      @keyframes glow {
+        0% {
+          box-shadow: 0 0 5px #0ff;
+        }
+        50% {
+          box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+        }
+        100% {
+          box-shadow: 0 0 5px #0ff;
+        }
+      }
+
+      h4,
+      p {
+        font-size: 20px;
+      }
+      section {
+        background-color: whitesmoke;
+        width: 80%;
+        padding: 60px 10%;
+        margin: 60px auto 0 auto;
+        position: relative;
+        border-radius: 30px;
+        box-shadow: 5px 5px 10px grey;
+      }
+
+      section:nth-of-type(even) {
+        background: #f0f0f0;
+      }
+      h2 {
+        font-size: 40px;
+        color: rgb(12, 157, 157);
+      }
+
+      .skill-bar {
+        margin-bottom: 20px;
+      }
+
+      .skill-bar .bar {
+        background-color: aliceblue;
+        border-radius: 20px;
+        overflow: hidden;
+      }
+      .skill-bar .fill {
+        height: 20px;
+        background-color: rgb(134, 40, 107);
+        animation: fillBar 2s ease-out forwards;
+      }
+      @keyframes fillBar {
+        from {
+          width: 0;
+        }
+        to {
+          width: 100%;
+        }
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        max-width: 500px;
+        margin: auto;
+      }
+      form input,
+      textarea {
+        padding: 15px;
+        border-radius: 10px;
+      }
+
+      button {
+        background-color: blue;
+        padding: 15px;
+        width: 30%;
+        border-radius: 10px;
+        color: azure;
+      }
+      button:hover {
+        background-color: rgb(40, 154, 78);
+        color: rgb(12, 24, 24);
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <li>
+        <a href="#" class="logo">My Porfolio.</a>
+      </li>
+      <ul>
+        <li class="active"><a href="#home">Home</a></li>
+        <li><a href="#skill">Skill</a></li>
+
+        <li><a href="#project">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="wrapper" id="home">
+      <div class="child1">
+        <h3>
+          <span>HELLO</span>
+        </h3>
+
+        <h4>I'm Nelson Moirangthem</h4>
+        <p>And I am front-end developer.</p>
+      </div>
+    </section>
+
+    <section id="skill">
+      <h2>Skills</h2>
+      <div class="skill-bar">
+        <p>HTML</p>
+        <div class="bar"><div class="fill" style="width: 90%"></div></div>
+      </div>
+      <div class="skill-bar">
+        <p>CSS</p>
+        <div class="bar"><div class="fill" style="width: 85%"></div></div>
+      </div>
+      <div class="skill-bar">
+        <p>JavaScript</p>
+        <div class="bar"><div class="fill" style="width: 75%"></div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name:" required />
+        <br />
+        <br />
+        <input type="email" placeholder="Your email-ID" required />
+        <br />
+        <br />
+        <textarea placeholder="Your message"></textarea>
+        <br />
+        <br />
+        <button>Submit</button>
+      </form>
+    </section>
+  </body>
+</html>

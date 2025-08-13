@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catch the Object Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Catch the Moving Objects!</h1>
+    <div class="score">Caught: <span id="score">0</span></div>
+    <div class="game-area">
+      <a href="#target1" class="target" id="target1"></a>
+      <a href="#target2" class="target" id="target2"></a>
+      <a href="#target3" class="target" id="target3"></a>
+      <a href="#target4" class="target" id="target4"></a>
+      <a href="#target5" class="target" id="target5"></a>
+    </div>
+  </body>
+</html>
